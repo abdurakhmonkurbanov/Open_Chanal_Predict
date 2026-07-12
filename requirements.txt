@@ -1,0 +1,7 @@
+Django==6.0.*
+mysqlclient
+widget-tweaks
+pandas
+numpy
+scikit-learn
+joblib
